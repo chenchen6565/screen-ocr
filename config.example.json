@@ -1,0 +1,9 @@
+{
+  "hotkey_once": "ctrl+alt+q",
+  "hotkey_monitor": "ctrl+alt+w",
+  "hotkey_stop": "ctrl+alt+x",
+  "alnum_only": true,
+  "monitor_interval": 0.8,
+  "upscale": 2,
+  "show_toast": true
+}
